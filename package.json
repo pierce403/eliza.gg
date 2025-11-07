@@ -44,7 +44,7 @@
     "@vercel/analytics": "^1.4.1",
     "@xata.io/client": "^0.30.1",
     "agiverse": "^0.1.1",
-    "ai": "^4.0.22",
+    "ai": "^5.0.89",
     "braintrust": "^0.0.177",
     "clsx": "^2.1.1",
     "codemirror": "^6.0.1",
